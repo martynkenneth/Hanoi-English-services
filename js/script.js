@@ -130,6 +130,18 @@
     return haystack.includes(term);
   }
 
+  // A listing that paid for its placement must not pass PageRank to the
+  // business through it. Google treats a link bought with money as a link
+  // scheme unless it carries rel="sponsored", and the penalty would land on
+  // this site — which would make every slot already sold worth nothing.
+  // Free listings are editorial, nobody paid for them, so they stay as they
+  // are. Keyed off the tier rather than the renderer, so a paid listing drawn
+  // as a row is marked too.
+  function webRel(listing) {
+    const paid = listing.tier === "prime" || listing.tier === "featured";
+    return paid ? "noopener sponsored" : "noopener";
+  }
+
   function cardHtml(listing, showCategory) {
     const isFeatured = listing.tier === "featured" || listing.tier === "prime";
     const badge =
@@ -150,7 +162,7 @@
     const ref = safeUrl(listing.referralUrl);
     const url = safeUrl(listing.website);
     const webBtn = url
-      ? `<a class="${ref ? "" : "primary"}" href="${url}" target="_blank" rel="noopener">🌐 Website</a>`
+      ? `<a class="${ref ? "" : "primary"}" href="${url}" target="_blank" rel="${webRel(listing)}">🌐 Website</a>`
       : "";
     const bookBtn = ref
       ? `<a class="primary" href="${ref}" target="_blank" rel="noopener sponsored nofollow">📅 Book</a>`
@@ -202,7 +214,7 @@
     const ref = safeUrl(listing.referralUrl);
     const url = safeUrl(listing.website);
     const webBtn = url
-      ? `<a href="${url}" target="_blank" rel="noopener">🌐 Website</a>`
+      ? `<a href="${url}" target="_blank" rel="${webRel(listing)}">🌐 Website</a>`
       : "";
     const bookBtn = ref
       ? `<a href="${ref}" target="_blank" rel="noopener sponsored nofollow">📅 Book</a>`

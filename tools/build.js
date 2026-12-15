@@ -133,6 +133,18 @@ function confirmedSuffix(items) {
   return `${items.length - unconfirmed} of ${items.length} confirmed by phone so far.`;
 }
 
+// A listing that paid for its placement must not pass PageRank to the
+// business through it. Google treats a link bought with money as a link
+// scheme unless it carries rel="sponsored", and the penalty would land on
+// this site — which would make every slot already sold worth nothing.
+// Free listings are editorial, nobody paid for them, so they stay as they
+// are. Keyed off the tier rather than the renderer, so a paid listing drawn
+// as a row is marked too.
+function webRel(l) {
+  const paid = l.tier === "prime" || l.tier === "featured";
+  return paid ? "noopener sponsored" : "noopener";
+}
+
 function cardHtml(l) {
   const badge =
     l.tier === "prime"
@@ -145,7 +157,7 @@ function cardHtml(l) {
   const ref = safeUrl(l.referralUrl);
   const url = safeUrl(l.website);
   const web = url
-    ? `<a class="${ref ? "" : "primary"}" href="${url}" target="_blank" rel="noopener">🌐 Website</a>`
+    ? `<a class="${ref ? "" : "primary"}" href="${url}" target="_blank" rel="${webRel(l)}">🌐 Website</a>`
     : "";
   const book = ref
     ? `<a class="primary" href="${ref}" target="_blank" rel="noopener sponsored nofollow">📅 Book</a>`
@@ -179,7 +191,7 @@ function rowHtml(l) {
   const call = l.phone ? `<a href="tel:${esc(phoneHref)}">📞 Call</a>` : "";
   const ref = safeUrl(l.referralUrl);
   const url = safeUrl(l.website);
-  const web = url ? `<a href="${url}" target="_blank" rel="noopener">🌐 Website</a>` : "";
+  const web = url ? `<a href="${url}" target="_blank" rel="${webRel(l)}">🌐 Website</a>` : "";
   const book = ref
     ? `<a href="${ref}" target="_blank" rel="noopener sponsored nofollow">📅 Book</a>`
     : "";
