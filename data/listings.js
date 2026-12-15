@@ -81,7 +81,6 @@ const LISTINGS = [
     englishLevel: "Fluent",
     tier: "free",
     dateAdded: "2026-09-19",
-    unverified: true,
     verify: "https://www.google.com/maps/search/?api=1&query=Dental+365+Nguyen+Thi+Dinh+Trung+Hoa+Cau+Giay+Hanoi"
   },
   {
@@ -95,7 +94,6 @@ const LISTINGS = [
     englishLevel: "Good",
     tier: "free",
     dateAdded: "2026-09-17",
-    unverified: true,
     verify: "https://www.google.com/maps/search/?api=1&query=SAGE+Wellness+Dang+Thai+Mai+Tay+Ho+Hanoi"
   },
   {
@@ -109,7 +107,6 @@ const LISTINGS = [
     englishLevel: "Fluent",
     tier: "free",
     dateAdded: "2026-09-16",
-    unverified: true,
     verify: "https://www.google.com/maps/search/?api=1&query=Just+Cruizin+Hanoi+Tu+Lien+Tay+Ho"
   },
   {
@@ -123,7 +120,6 @@ const LISTINGS = [
     englishLevel: "Fluent",
     tier: "free",
     dateAdded: "2026-09-16",
-    unverified: true,
     verify: "https://www.google.com/maps/search/?api=1&query=Kensington+Vietnam+Real+Estate+VEAM+Tower+Hanoi"
   },
   {
