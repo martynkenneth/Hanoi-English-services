@@ -140,6 +140,30 @@ function confirmedSuffix(items) {
 // Free listings are editorial, nobody paid for them, so they stay as they
 // are. Keyed off the tier rather than the renderer, so a paid listing drawn
 // as a row is marked too.
+// Google shows roughly 155 characters of a description and cuts the rest
+// mid-sentence. The article intros are standfirst paragraphs written to be
+// read on the page, and all five ran to 200-270 characters, so every article
+// was being truncated in search results — on the pages that already earn the
+// most traffic. Prefer a hand-written `summary`; fall back to the intro cut
+// at a sentence end, and only then at a word, so a new article without one
+// still gets something that reads as a finished thought.
+const DESC_MAX = 155;
+
+function metaDescription(a) {
+  if (a.summary) return a.summary;
+  const intro = String(a.intro || "");
+  if (intro.length <= DESC_MAX) return intro;
+
+  const head = intro.slice(0, DESC_MAX);
+  const lastStop = Math.max(head.lastIndexOf(". "), head.lastIndexOf("? "));
+  // Only take the sentence break if it leaves a usable description, otherwise
+  // a short opening sentence would throw away most of the budget.
+  if (lastStop > DESC_MAX * 0.5) return head.slice(0, lastStop + 1);
+
+  const lastSpace = head.lastIndexOf(" ");
+  return (lastSpace > 0 ? head.slice(0, lastSpace) : head).replace(/[,;:—-]$/, "") + "…";
+}
+
 function webRel(l) {
   const paid = l.tier === "prime" || l.tier === "featured";
   return paid ? "noopener sponsored" : "noopener";
@@ -546,7 +570,7 @@ function articlePage(a, cat, items) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(a.title)}</title>
-<meta name="description" content="${esc(a.intro)}">
+<meta name="description" content="${esc(metaDescription(a))}">
 <link rel="canonical" href="${url}">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 30 20%22><rect width=%2230%22 height=%2220%22 fill=%22%23da251d%22/><polygon fill=%22%23ffff00%22 points=%2215,4 16.57,8.84 21.66,8.84 17.54,11.83 19.11,16.66 15,13.67 10.89,16.66 12.46,11.83 8.34,8.84 13.43,8.84%22/></svg>">
 <meta property="og:type" content="article">

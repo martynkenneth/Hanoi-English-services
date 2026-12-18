@@ -36,6 +36,8 @@ const ARTICLES = [
     title: "Renting a Motorbike in Hanoi: What to Check Before You Pay",
     intro:
       "A bike is how most foreigners get around Hanoi, and the rental itself is cheap. What catches people out are the things nobody mentions until something goes wrong — what the price excludes, which charges appear later, and what a shop will ask you to leave as a deposit.",
+    summary:
+      "What a Hanoi bike rental really costs: what the daily price excludes, the charges that appear later, and what shops ask you to leave as a deposit.",
     asOf: "September 2026",
     sections: [
       {
@@ -127,6 +129,8 @@ const ARTICLES = [
     title: "How Long Does a Vietnam Visa Take? What Affects Timing and Cost",
     intro:
       "The honest answer is that it depends on your passport. Processing time, paperwork and price all shift with nationality, visa type and how much notice you give — which is why two people applying the same week can have very different experiences.",
+    summary:
+      "How long a Vietnam visa takes depends on your passport. What shifts the timing and the price, and how much notice you actually need to give.",
     asOf: "September 2026",
     sections: [
       {
@@ -197,6 +201,8 @@ const ARTICLES = [
     title: "Yoga in Hanoi: How to Choose a Class That Suits You",
     intro:
       "Hanoi has plenty of studios and most will happily take your money for whichever class you pick. Choosing well takes about five minutes of asking, and the questions worth asking are not the obvious ones.",
+    summary:
+      "Picking a yoga class in Hanoi takes five minutes of asking — but not the obvious questions. What to check on style, teachers, drop-ins and price.",
     asOf: "September 2026",
     sections: [
       {
@@ -284,6 +290,8 @@ const ARTICLES = [
     title: "Where to Live in Hanoi: Choosing an Area and Renting Without Surprises",
     intro:
       "Every agent in Hanoi gets asked which district is best, and the honest answer is that it depends on your morning commute rather than on the area's reputation. Here is how to narrow it down, and what to check before you sign anything.",
+    summary:
+      "Which Hanoi district suits you depends on your commute, not the area's reputation. How to narrow it down, and what to check before you sign.",
     asOf: "September 2026",
     sections: [
       {
@@ -371,6 +379,8 @@ const ARTICLES = [
     title: "Choosing a Dentist in Hanoi: What to Ask Before Treatment",
     intro:
       "Dental work is one of the things foreigners in Hanoi most often pay for out of pocket, and the price range for what sounds like the same problem is enormous. Knowing which questions to ask is worth more than any price list.",
+    summary:
+      "Dental prices in Hanoi vary enormously for the same problem. The questions to ask before treatment, and why a clinic can't quote from a photo.",
     asOf: "September 2026",
     sections: [
       {
