@@ -42,6 +42,7 @@ Use these exact `category` keys:
 | `finance` | Insurance brokers, banking, financial advice |
 | `schools` | International schools, language schools, tutors |
 | `auto` | Car and motorbike sales, rental, repair |
+| `travel` | Tour operators, airport transfers, chauffeured cars and vans |
 | `tailors` | Tailors and clothing alterations |
 | `fitness` | Gyms, fitness studios, yoga |
 | `homeservices` | Cleaning, handyman, aircon servicing, laundry |

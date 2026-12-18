@@ -32,6 +32,7 @@ const CATEGORIES = [
   { key: "finance",      label: "Insurance & Banking",      icon: "💰" },
   { key: "schools",      label: "Schools & Tutors",         icon: "🎓" },
   { key: "auto",         label: "Auto & Motorbike",         icon: "🚗" },
+  { key: "travel",       label: "Travel & Transport",       icon: "✈️" },
   { key: "tailors",      label: "Tailors",                  icon: "🧵" },
   { key: "fitness",      label: "Fitness & Gyms",           icon: "🏋️" },
   { key: "homeservices", label: "Home Services & Cleaning", icon: "🧹" },
@@ -70,6 +71,48 @@ const LISTINGS = [
      Broke something? The site will tell you what and where instead of
      going blank, and GitHub emails you within a minute of pushing.
      ------------------------------------------------------------------ */
+  {
+    id: "hanoi-duc-anh-travel",
+    name: "Đức Anh Travel",
+    category: "travel",
+    description: "Licensed tour operator and chauffeured cars and vans, including Noi Bai airport runs.",
+    address: "63 Ngo 1, Ngo Thi Nham, Ha Dong, Hanoi",
+    phone: "+84 865 407 863",
+    website: "https://ducanhtravel.vn",
+    englishLevel: "Good",
+    tier: "free",
+    dateAdded: "2026-12-18",
+    unverified: true,
+    verify: "https://www.google.com/maps/search/?api=1&query=Duc+Anh+Travel+Ngo+Thi+Nham+Ha+Dong+Hanoi"
+  },
+  {
+    id: "hanoi-nest-living",
+    name: "Nest Living",
+    category: "realestate",
+    description: "Rental agency for expats in Tay Ho. English-speaking team and no tenant agency fees.",
+    address: "110 Yen Phu, Tay Ho, Hanoi",
+    phone: "+84 981 351 487",
+    website: "https://nestliving.vn/hanoi",
+    englishLevel: "Fluent",
+    tier: "free",
+    dateAdded: "2026-12-18",
+    unverified: true,
+    verify: "https://www.google.com/maps/search/?api=1&query=Nest+Living+Yen+Phu+Tay+Ho+Hanoi"
+  },
+  {
+    id: "hanoi-band-booster-ielts",
+    name: "Band Booster IELTS",
+    category: "schools",
+    description: "One-to-one online IELTS coaching from a Hanoi-based CELTA teacher. Free trial session.",
+    address: "Online, Hanoi-based teacher",
+    phone: "+84 383 390 963",
+    website: "https://bandboosterielts.com",
+    englishLevel: "Fluent",
+    tier: "free",
+    dateAdded: "2026-12-18",
+    unverified: true,
+    verify: "https://bandboosterielts.com"
+  },
   {
     id: "hanoi-dental-365",
     name: "Dental 365",
