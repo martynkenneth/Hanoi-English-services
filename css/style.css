@@ -107,6 +107,23 @@ a { color: var(--red); }
   outline: 3px solid var(--gold);
 }
 
+/* Business-owner prompt in the hero. Quiet on purpose — it sits under the
+   search bar, which is what most visitors came for, and it only needs to
+   catch the minority who own a business rather than want one. */
+.hero-aside {
+  margin: 18px 0 0;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+.hero-aside a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+.hero-aside a:hover { color: var(--gold); }
+
 /* Category nav */
 .category-nav {
   background: #fff;
