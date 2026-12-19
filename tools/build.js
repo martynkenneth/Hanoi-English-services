@@ -164,6 +164,25 @@ function metaDescription(a) {
   return (lastSpace > 0 ? head.slice(0, lastSpace) : head).replace(/[,;:—-]$/, "") + "…";
 }
 
+// Guides and articles carried nothing but a "List Your Business" link in the
+// header nav, while the homepage and category pages each get a full pitch.
+// Between them those pages take roughly 600 page views a month — and they are
+// the warmest audience on the site, because a trade's own price guide is read
+// by people in that trade checking what competitors charge. This sits directly
+// under the category listing section, so "one of these businesses" is always
+// clear without having to bend each category label into a sentence.
+function listCta() {
+  return `    <aside class="list-cta">
+      <span class="list-cta-text">
+        <strong>Do you run one of these businesses?</strong>
+        A free listing puts your name, description, district and contact details in front of
+        people already looking for you. Every listing is confirmed by phone before it goes live.
+      </span>
+      <a class="cta-btn" href="${SITE}/#get-listed">Add your business →</a>
+    </aside>
+`;
+}
+
 function webRel(l) {
   const paid = l.tier === "prime" || l.tier === "featured";
   return paid ? "noopener sponsored" : "noopener";
@@ -532,7 +551,7 @@ ${guide.sources
 ${listingsHtml(items)}
     <p class="guide-lede"><a href="${SITE}/${cat.key}/">See the full ${esc(cat.label.toLowerCase())} listing →</a></p>
   </section>
-</main>
+${listCta()}</main>
 
 <footer class="site-footer">
   <div class="wrap">
@@ -650,7 +669,7 @@ ${a.sources
 ${listingsHtml(items)}
     <p class="guide-lede"><a href="${SITE}/${cat.key}/">See the full ${esc(cat.label.toLowerCase())} listing →</a></p>
   </section>
-</main>
+${listCta()}</main>
 
 <footer class="site-footer">
   <div class="wrap">

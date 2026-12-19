@@ -645,6 +645,46 @@ html { scroll-behavior: smooth; }
   font-style: italic;
 }
 
+/* Prompt for business owners at the foot of guide and article pages. Those
+   pages are read by people in the trade checking what competitors charge,
+   which makes them the warmest audience on the site — but they carried
+   nothing but a link in the header nav. Deliberately quieter than the gold
+   guide-banner, which means "read this": a reader who is not a business
+   owner should be able to skip it without it shouting at them. */
+.list-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  margin: 30px 0 8px;
+  box-shadow: var(--shadow);
+}
+.list-cta-text {
+  font-size: 0.89rem;
+  color: var(--ink-soft);
+  flex: 1 1 320px;
+}
+.list-cta-text strong {
+  display: block;
+  color: var(--ink);
+  font-size: 1.02rem;
+  margin-bottom: 4px;
+}
+.list-cta .cta-btn {
+  padding: 11px 22px;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  flex: none;
+}
+@media (max-width: 520px) {
+  .list-cta .cta-btn { width: 100%; text-align: center; }
+}
+
 /* Interview quotes inside articles — the part competitors can't copy, so
    they should look like the centrepiece rather than a footnote. */
 .biz-quote {
