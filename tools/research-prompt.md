@@ -40,6 +40,7 @@ Use these exact `category` keys:
 | `realestate` | Real estate agents, rental agents |
 | `visa` | Visa, work permit and immigration services |
 | `finance` | Insurance brokers, banking, financial advice |
+| `mobile` | SIM and eSIM sellers, home internet installation, phone shops |
 | `schools` | International schools, language schools, tutors |
 | `auto` | Car and motorbike sales, rental, repair |
 | `travel` | Tour operators, airport transfers, chauffeured cars and vans |

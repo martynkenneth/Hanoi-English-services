@@ -30,6 +30,7 @@ const CATEGORIES = [
   { key: "realestate",   label: "Real Estate Agents",       icon: "🏠" },
   { key: "visa",         label: "Visa & Immigration",       icon: "🛂" },
   { key: "finance",      label: "Insurance & Banking",      icon: "💰" },
+  { key: "mobile",       label: "Mobile & Internet",        icon: "📱" },
   { key: "schools",      label: "Schools & Tutors",         icon: "🎓" },
   { key: "auto",         label: "Auto & Motorbike",         icon: "🚗" },
   { key: "travel",       label: "Travel & Transport",       icon: "✈️" },
@@ -71,6 +72,20 @@ const LISTINGS = [
      Broke something? The site will tell you what and where instead of
      going blank, and GitHub emails you within a minute of pushing.
      ------------------------------------------------------------------ */
+  {
+    id: "hanoi-vietnam-esim",
+    name: "Vietnam eSIM",
+    category: "mobile",
+    description: "eSIM data plans for Vietnam, bought online and activated before you land.",
+    address: "Online, based in Tay Ho, Hanoi",
+    phone: "+84 559 080 644",
+    website: "https://vietnamesim.vn/",
+    englishLevel: "Basic",
+    tier: "free",
+    dateAdded: "2026-12-20",
+    unverified: true,
+    verify: "https://vietnamesim.vn/"
+  },
   {
     id: "hanoi-duc-anh-travel",
     name: "Đức Anh Travel",
