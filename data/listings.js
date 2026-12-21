@@ -83,7 +83,6 @@ const LISTINGS = [
     englishLevel: "Basic",
     tier: "free",
     dateAdded: "2026-12-20",
-    unverified: true,
     verify: "https://vietnamesim.vn/"
   },
   {
@@ -97,7 +96,6 @@ const LISTINGS = [
     englishLevel: "Good",
     tier: "free",
     dateAdded: "2026-12-18",
-    unverified: true,
     verify: "https://www.google.com/maps/search/?api=1&query=Duc+Anh+Travel+Ngo+Thi+Nham+Ha+Dong+Hanoi"
   },
   {
@@ -111,7 +109,6 @@ const LISTINGS = [
     englishLevel: "Fluent",
     tier: "free",
     dateAdded: "2026-12-18",
-    unverified: true,
     verify: "https://www.google.com/maps/search/?api=1&query=Nest+Living+Yen+Phu+Tay+Ho+Hanoi"
   },
   {
@@ -125,7 +122,6 @@ const LISTINGS = [
     englishLevel: "Fluent",
     tier: "free",
     dateAdded: "2026-12-18",
-    unverified: true,
     verify: "https://bandboosterielts.com"
   },
   {
