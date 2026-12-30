@@ -73,6 +73,20 @@ const LISTINGS = [
      going blank, and GitHub emails you within a minute of pushing.
      ------------------------------------------------------------------ */
   {
+    id: "hanoi-sugar-pie-pet-spa",
+    name: "Sugar Pie Pet Spa & Dog Hotel",
+    category: "vets",
+    description: "Dog and cat grooming, plus dog daycare and boarding. Pickup and drop-off available.",
+    address: "32A, Alley 78, Lane 90 Gia Quat, Long Bien, Hanoi",
+    phone: "+84 944 450 606",
+    website: "https://sugarpie.vn/sugar-pie-long-bien/",
+    englishLevel: "Basic",
+    tier: "free",
+    dateAdded: "2026-12-30",
+    unverified: true,
+    verify: "https://sugarpie.vn/sugar-pie-long-bien/"
+  },
+  {
     id: "hanoi-vman-tailor",
     name: "VMan Tailor",
     category: "tailors",
