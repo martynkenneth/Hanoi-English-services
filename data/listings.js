@@ -73,6 +73,20 @@ const LISTINGS = [
      going blank, and GitHub emails you within a minute of pushing.
      ------------------------------------------------------------------ */
   {
+    id: "hanoi-vman-tailor",
+    name: "VMan Tailor",
+    category: "tailors",
+    description: "Bespoke suits and tuxedos in the Old Quarter. Express tailoring in 2–5 days.",
+    address: "75B Nguyen Huu Huan, Hoan Kiem, Hanoi",
+    phone: "+84 839 470 349",
+    website: "https://vmantailorbespokesuit.com/",
+    englishLevel: "Fluent",
+    tier: "free",
+    dateAdded: "2026-12-30",
+    unverified: true,
+    verify: "https://www.google.com/maps/search/?api=1&query=VMan+Tailor+75B+Nguyen+Huu+Huan+Hoan+Kiem+Hanoi"
+  },
+  {
     id: "hanoi-vietnam-esim",
     name: "Vietnam eSIM",
     category: "mobile",
